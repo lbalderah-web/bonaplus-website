@@ -2,6 +2,15 @@
 
 Concise record of shipped work, dated observations, available measurements and the next highest-value action. Ranking observations are individual checks unless Search Console data confirms a trend.
 
+## 2026-11-29 — Complete cleaning-category Cloro options
+
+- Production health before editing: Vercel production commit `180ade7` was `READY`, no open pull requests or newer commits were present, all 17 sitemap pages loaded with one H1, matching self-canonicals, no blank image alternatives, no broken loaded images and no horizontal overflow. The legacy product redirect retained `producto=cloro-tapa`, required security headers remained present and Vercel reported no runtime errors in the preceding 24 hours.
+- Dated search observation: public results reviewed on 2026-11-29 showed the homepage crawled today with the 170 ml capped presentation, while the cleaning-category result was last crawled the prior month and still described only Cloro 150 ml. This is an individual crawl observation, not a ranking, traffic or conversion trend.
+- Improvement: updated `/productos-limpieza/` to present Cloro 150 ml and 170 ml with cap, added direct selection links that retain the correct catalog parameter and aligned the category ItemList. Updated only that page's sitemap date; titles and private commercial details were unchanged.
+- Preview verification: Vercel preview `32002cb` was `READY`; the category retained one H1 and its production self-canonical, with no broken loaded images or horizontal overflow at the available 1348 px viewport. The 170 ml link selected capped Cloro, an editable 400-box quantity reached the itemized review and WhatsApp was not opened or sent. Mobile CSS and layout were unchanged; a dedicated mobile viewport was unavailable in this run.
+- Measurement limitation: Search Console and first-party analytics reporting were unavailable, so no ranking, traffic, inquiry or sales gain is claimed.
+- Next priority: allow recrawling and compare Search Console 28-day periods when access becomes available before changing titles or adding new SEO copy.
+
 ## 2026-11-28 — Complete wholesale presentation comparison
 
 - Production health before editing: Vercel production commit `c2eb248` was `READY`, no open pull requests or newer commits were present, all 17 sitemap URLs and 45 discovered internal URLs/assets passed, required security headers remained present and Vercel reported no runtime errors in the preceding 24 hours.
