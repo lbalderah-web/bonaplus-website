@@ -2,6 +2,15 @@
 
 Concise record of shipped work, dated observations, available measurements and the next highest-value action. Ranking observations are individual checks unless Search Console data confirms a trend.
 
+## 2026-11-30 — Accurate sitemap release dates
+
+- Production health before editing: Vercel production commit `dc7e9de` was `READY`, no open pull requests or newer commits were present, all 17 canonical pages passed H1, self-canonical, image-alternative, loaded-image and horizontal-overflow checks. The legacy product redirect retained `producto=cloro-tapa`, a 400-box capped Cloro selection reached the itemized review without opening WhatsApp, and Vercel reported no runtime errors in the preceding 24 hours.
+- Dated search observation: public results reviewed on 2026-11-30 showed the homepage and company page crawled today, while the wholesale and cleaning-category results still reflected their pre-release versions from the prior month. This is an individual crawl observation, not a ranking, traffic or conversion trend.
+- Improvement: corrected sitemap `lastmod` dates only for pages with verified November releases: homepage, Cloro and Vinagre to 2026-11-26; wholesale to 2026-11-28. The cleaning category retains its verified 2026-11-29 date. No page title, description, visual, commercial detail or canonical changed.
+- Preview verification: Vercel preview `2a19be5` was `READY`; the XML returned HTTP 200 with 17 unique URLs, valid ISO dates and the expected five revised release dates.
+- Measurement limitation: Search Console and first-party analytics reporting were unavailable, so no ranking, traffic, inquiry or sales gain is claimed.
+- Next priority: allow recrawling and compare Search Console 28-day periods when access becomes available before changing titles or adding new SEO copy.
+
 ## 2026-11-29 — Complete cleaning-category Cloro options
 
 - Production health before editing: Vercel production commit `180ade7` was `READY`, no open pull requests or newer commits were present, all 17 sitemap pages loaded with one H1, matching self-canonicals, no blank image alternatives, no broken loaded images and no horizontal overflow. The legacy product redirect retained `producto=cloro-tapa`, required security headers remained present and Vercel reported no runtime errors in the preceding 24 hours.
