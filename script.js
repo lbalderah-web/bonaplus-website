@@ -163,12 +163,22 @@ if (requestedProductId && requestedProductId in quantities) {
 let activeFilter = 'all';
 const searchInput = document.getElementById('productSearch');
 const filterButtons = document.querySelectorAll('[data-filter]');
-const normalizeSearch = value => value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+function searchTerms(value) {
+  return value.toLowerCase().normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .match(/[a-z]+|\d+/g) || [];
+}
+function matchesCatalogSearch(product, terms) {
+  const words = searchTerms(`${product.name} ${product.size}`);
+  return terms.every(term => /^\d+$/.test(term)
+    ? words.includes(term)
+    : words.some(word => word.includes(term)));
+}
 function filterProducts() {
-  const query = normalizeSearch(searchInput?.value.trim() || '');
+  const terms = searchTerms(searchInput?.value || '');
   let count = 0;
   products.forEach(product => {
-    const visible = (activeFilter === 'all' || categoryFor(product) === activeFilter) && normalizeSearch(`${product.name} ${product.size}`).includes(query);
+    const visible = (activeFilter === 'all' || categoryFor(product) === activeFilter) && matchesCatalogSearch(product, terms);
     const card = document.getElementById(`card-${product.id}`);
     if (card) card.hidden = !visible;
     if (visible) count++;
