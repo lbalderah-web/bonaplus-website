@@ -2,6 +2,13 @@
 
 Concise record of shipped work, dated observations, available measurements and the next highest-value action. Ranking observations are individual checks unless Search Console data confirms a trend.
 
+## 2026-12-27 — Catalog search by presentation size
+
+- Reproduced a buyer-facing issue: `cloro 170ml` returned no catalog cards even though the capped presentation was already orderable. Public results for compact size queries included the official homepage and cleaning category and a Dominican distributor for the generic Cloro query; the older Cloro result still showed only 150 ml. These are individual observations, not measured rankings.
+- Search now matches product words in either order, with or without accents or spaces before `ml`; a numeric size matches exactly. Existing category filters, reset, catalog, quantities and quotation logic are unchanged.
+- Before publishing: Vercel preview `41ed909` was READY and served the exact tested script. Nine catalog queries plus category and reset checks passed; all 17 production canonical URLs, security headers and the legacy redirect were healthy. The protected preview was validated by authenticated request and JavaScript checks; no mobile browser was available for preview validation.
+- Next priority: verify Cloro recrawling and compare 28-day Search Console periods when reporting access is available. No traffic, lead or sales change is established.
+
 ## 2026-11-30 — Accurate sitemap release dates
 
 - Production health before editing: Vercel production commit `dc7e9de` was `READY`, no open pull requests or newer commits were present, all 17 canonical pages passed H1, self-canonical, image-alternative, loaded-image and horizontal-overflow checks. The legacy product redirect retained `producto=cloro-tapa`, a 400-box capped Cloro selection reached the itemized review without opening WhatsApp, and Vercel reported no runtime errors in the preceding 24 hours.
