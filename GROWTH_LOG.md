@@ -2,6 +2,13 @@
 
 Concise record of shipped work, dated observations, available measurements and the next highest-value action. Ranking observations are individual checks unless Search Console data confirms a trend.
 
+## 2026-12-29 — From wholesale guide to an itemized quote
+
+- The guide already appeared in a public search for how to order cleaning products wholesale in the Dominican Republic. A distributor result also exposed a direct path to a quote. This is a dated observation, not a ranking or lead trend.
+- Connected the guide steps to the current presentation comparison and editable catalog. Added an illustrative mixed order, clarified that 400 boxes are not a minimum, and explained the itemized review before WhatsApp. No prices, titles, business rules or order code changed. Updated only the guide's sitemap date.
+- Before editing, all 17 canonical pages and 28 additional linked resources responded; Vercel showed the production build ready and no runtime errors in the preceding 24 hours.
+- Next: confirm guide recrawling and use first-party reporting when available to compare 28-day periods. A WhatsApp click is not a received inquiry.
+
 ## 2026-12-27 — Catalog search by presentation size
 
 - Reproduced a buyer-facing issue: `cloro 170ml` returned no catalog cards even though the capped presentation was already orderable. Public results for compact size queries included the official homepage and cleaning category and a Dominican distributor for the generic Cloro query; the older Cloro result still showed only 150 ml. These are individual observations, not measured rankings.
